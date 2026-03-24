@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0D1F3C;
+  --color-saffron: #F5A623;
+  --color-offwhite: #F9F7F4;
+  --font-cairo: "Cairo", sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-jakarta {
+  font-family: var(--font-jakarta);
+}
+
+.font-cairo {
+  font-family: var(--font-cairo);
+}
+
+.halftone-bg {
+  background-image: radial-gradient(#0D1F3C 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.05;
+}
+
+.diagonal-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 2px,
+    transparent 2px,
+    transparent 8px
+  );
+}
+
+/* Hide scrollbar for horizontal scroll areas */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
